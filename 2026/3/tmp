@@ -1,0 +1,2136 @@
+#..#..#
+.......
+.......
+#..#..#
+.......
+.......
+#..#..#
+7
+7
+---
+Get @ x:0 y:0
+1
+ANGLE = 0
+x:0 y:0
+size : 1
+angle : 0
+---------
+Get_ANGLE x:0 y:0 index:0 size:1 angle:0
+Get @ x:1 y:0
+.
+Get_ANGLE x:0 y:0 index:0 size:1 angle:0
+Get @ x:1 y:0
+Not found
+2
+ANGLE = 0
+x:0 y:0
+size : 2
+angle : 0
+---------
+Get_ANGLE x:0 y:0 index:0 size:2 angle:0
+Get @ x:2 y:0
+.
+Get_ANGLE x:0 y:0 index:0 size:2 angle:0
+Get @ x:2 y:0
+Not found
+ANGLE = 1
+x:0 y:0
+size : 2
+angle : 1
+---------
+Get_ANGLE x:0 y:0 index:0 size:2 angle:1
+Get @ x:1 y:1
+.
+Get_ANGLE x:0 y:0 index:0 size:2 angle:1
+Get @ x:1 y:1
+Not found
+3
+ANGLE = 0
+x:0 y:0
+size : 3
+angle : 0
+---------
+Get_ANGLE x:0 y:0 index:0 size:3 angle:0
+Get @ x:3 y:0
+#
+Get_ANGLE x:0 y:0 index:0 size:3 angle:0
+Get @ x:3 y:0
+---------
+Get_ANGLE x:0 y:0 index:1 size:3 angle:0
+Get @ x:0 y:3
+#
+Get_ANGLE x:0 y:0 index:1 size:3 angle:0
+Get @ x:0 y:3
+---------
+Get_ANGLE x:0 y:0 index:2 size:3 angle:0
+Get @ x:3 y:3
+#
+Get_ANGLE x:0 y:0 index:2 size:3 angle:0
+Get @ x:3 y:3
+Found
+New square
+ANGLE = 1
+x:0 y:0
+size : 3
+angle : 1
+---------
+Get_ANGLE x:0 y:0 index:0 size:3 angle:1
+Get @ x:2 y:1
+.
+Get_ANGLE x:0 y:0 index:0 size:3 angle:1
+Get @ x:2 y:1
+Not found
+ANGLE = 2
+x:0 y:0
+size : 3
+angle : 2
+---------
+Get_ANGLE x:0 y:0 index:0 size:3 angle:2
+Get @ x:1 y:2
+.
+Get_ANGLE x:0 y:0 index:0 size:3 angle:2
+Get @ x:1 y:2
+Not found
+1 squares of 3
+4
+ANGLE = 0
+x:0 y:0
+size : 4
+angle : 0
+---------
+Get_ANGLE x:0 y:0 index:0 size:4 angle:0
+Get @ x:4 y:0
+.
+Get_ANGLE x:0 y:0 index:0 size:4 angle:0
+Get @ x:4 y:0
+Not found
+ANGLE = 1
+x:0 y:0
+size : 4
+angle : 1
+---------
+Get_ANGLE x:0 y:0 index:0 size:4 angle:1
+Get @ x:3 y:1
+.
+Get_ANGLE x:0 y:0 index:0 size:4 angle:1
+Get @ x:3 y:1
+Not found
+ANGLE = 2
+x:0 y:0
+size : 4
+angle : 2
+---------
+Get_ANGLE x:0 y:0 index:0 size:4 angle:2
+Get @ x:2 y:2
+.
+Get_ANGLE x:0 y:0 index:0 size:4 angle:2
+Get @ x:2 y:2
+Not found
+ANGLE = 3
+x:0 y:0
+size : 4
+angle : 3
+---------
+Get_ANGLE x:0 y:0 index:0 size:4 angle:3
+Get @ x:1 y:3
+.
+Get_ANGLE x:0 y:0 index:0 size:4 angle:3
+Get @ x:1 y:3
+Not found
+5
+ANGLE = 0
+x:0 y:0
+size : 5
+angle : 0
+---------
+Get_ANGLE x:0 y:0 index:0 size:5 angle:0
+Get @ x:5 y:0
+.
+Get_ANGLE x:0 y:0 index:0 size:5 angle:0
+Get @ x:5 y:0
+Not found
+ANGLE = 1
+x:0 y:0
+size : 5
+angle : 1
+---------
+Get_ANGLE x:0 y:0 index:0 size:5 angle:1
+Get @ x:4 y:1
+.
+Get_ANGLE x:0 y:0 index:0 size:5 angle:1
+Get @ x:4 y:1
+Not found
+ANGLE = 2
+x:0 y:0
+size : 5
+angle : 2
+---------
+Get_ANGLE x:0 y:0 index:0 size:5 angle:2
+Get @ x:3 y:2
+.
+Get_ANGLE x:0 y:0 index:0 size:5 angle:2
+Get @ x:3 y:2
+Not found
+ANGLE = 3
+x:0 y:0
+size : 5
+angle : 3
+---------
+Get_ANGLE x:0 y:0 index:0 size:5 angle:3
+Get @ x:2 y:3
+.
+Get_ANGLE x:0 y:0 index:0 size:5 angle:3
+Get @ x:2 y:3
+Not found
+ANGLE = 4
+x:0 y:0
+size : 5
+angle : 4
+---------
+Get_ANGLE x:0 y:0 index:0 size:5 angle:4
+Get @ x:1 y:4
+.
+Get_ANGLE x:0 y:0 index:0 size:5 angle:4
+Get @ x:1 y:4
+Not found
+6
+ANGLE = 0
+x:0 y:0
+size : 6
+angle : 0
+---------
+Get_ANGLE x:0 y:0 index:0 size:6 angle:0
+Get @ x:6 y:0
+#
+Get_ANGLE x:0 y:0 index:0 size:6 angle:0
+Get @ x:6 y:0
+---------
+Get_ANGLE x:0 y:0 index:1 size:6 angle:0
+Get @ x:0 y:6
+#
+Get_ANGLE x:0 y:0 index:1 size:6 angle:0
+Get @ x:0 y:6
+---------
+Get_ANGLE x:0 y:0 index:2 size:6 angle:0
+Get @ x:6 y:6
+#
+Get_ANGLE x:0 y:0 index:2 size:6 angle:0
+Get @ x:6 y:6
+Found
+New square
+ANGLE = 1
+x:0 y:0
+size : 6
+angle : 1
+---------
+Get_ANGLE x:0 y:0 index:0 size:6 angle:1
+Get @ x:5 y:1
+.
+Get_ANGLE x:0 y:0 index:0 size:6 angle:1
+Get @ x:5 y:1
+Not found
+ANGLE = 2
+x:0 y:0
+size : 6
+angle : 2
+---------
+Get_ANGLE x:0 y:0 index:0 size:6 angle:2
+Get @ x:4 y:2
+.
+Get_ANGLE x:0 y:0 index:0 size:6 angle:2
+Get @ x:4 y:2
+Not found
+ANGLE = 3
+x:0 y:0
+size : 6
+angle : 3
+---------
+Get_ANGLE x:0 y:0 index:0 size:6 angle:3
+Get @ x:3 y:3
+#
+Get_ANGLE x:0 y:0 index:0 size:6 angle:3
+Get @ x:3 y:3
+---------
+Get_ANGLE x:0 y:0 index:1 size:6 angle:3
+None
+Get_ANGLE x:0 y:0 index:1 size:6 angle:3
+Not found
+ANGLE = 4
+x:0 y:0
+size : 6
+angle : 4
+---------
+Get_ANGLE x:0 y:0 index:0 size:6 angle:4
+Get @ x:2 y:4
+.
+Get_ANGLE x:0 y:0 index:0 size:6 angle:4
+Get @ x:2 y:4
+Not found
+ANGLE = 5
+x:0 y:0
+size : 6
+angle : 5
+---------
+Get_ANGLE x:0 y:0 index:0 size:6 angle:5
+Get @ x:1 y:5
+.
+Get_ANGLE x:0 y:0 index:0 size:6 angle:5
+Get @ x:1 y:5
+Not found
+1 squares of 6
+a
+Get @ x:1 y:0
+a
+Get @ x:2 y:0
+a
+Get @ x:3 y:0
+1
+ANGLE = 0
+x:3 y:0
+size : 1
+angle : 0
+---------
+Get_ANGLE x:3 y:0 index:0 size:1 angle:0
+Get @ x:4 y:0
+.
+Get_ANGLE x:3 y:0 index:0 size:1 angle:0
+Get @ x:4 y:0
+Not found
+2
+ANGLE = 0
+x:3 y:0
+size : 2
+angle : 0
+---------
+Get_ANGLE x:3 y:0 index:0 size:2 angle:0
+Get @ x:5 y:0
+.
+Get_ANGLE x:3 y:0 index:0 size:2 angle:0
+Get @ x:5 y:0
+Not found
+ANGLE = 1
+x:3 y:0
+size : 2
+angle : 1
+---------
+Get_ANGLE x:3 y:0 index:0 size:2 angle:1
+Get @ x:4 y:1
+.
+Get_ANGLE x:3 y:0 index:0 size:2 angle:1
+Get @ x:4 y:1
+Not found
+3
+ANGLE = 0
+x:3 y:0
+size : 3
+angle : 0
+---------
+Get_ANGLE x:3 y:0 index:0 size:3 angle:0
+Get @ x:6 y:0
+#
+Get_ANGLE x:3 y:0 index:0 size:3 angle:0
+Get @ x:6 y:0
+---------
+Get_ANGLE x:3 y:0 index:1 size:3 angle:0
+Get @ x:3 y:3
+#
+Get_ANGLE x:3 y:0 index:1 size:3 angle:0
+Get @ x:3 y:3
+---------
+Get_ANGLE x:3 y:0 index:2 size:3 angle:0
+Get @ x:6 y:3
+#
+Get_ANGLE x:3 y:0 index:2 size:3 angle:0
+Get @ x:6 y:3
+Found
+New square
+ANGLE = 1
+x:3 y:0
+size : 3
+angle : 1
+---------
+Get_ANGLE x:3 y:0 index:0 size:3 angle:1
+Get @ x:5 y:1
+.
+Get_ANGLE x:3 y:0 index:0 size:3 angle:1
+Get @ x:5 y:1
+Not found
+ANGLE = 2
+x:3 y:0
+size : 3
+angle : 2
+---------
+Get_ANGLE x:3 y:0 index:0 size:3 angle:2
+Get @ x:4 y:2
+.
+Get_ANGLE x:3 y:0 index:0 size:3 angle:2
+Get @ x:4 y:2
+Not found
+1 squares of 3
+4
+ANGLE = 0
+x:3 y:0
+size : 4
+angle : 0
+---------
+Get_ANGLE x:3 y:0 index:0 size:4 angle:0
+None
+Get_ANGLE x:3 y:0 index:0 size:4 angle:0
+Not found
+ANGLE = 1
+x:3 y:0
+size : 4
+angle : 1
+---------
+Get_ANGLE x:3 y:0 index:0 size:4 angle:1
+Get @ x:6 y:1
+.
+Get_ANGLE x:3 y:0 index:0 size:4 angle:1
+Get @ x:6 y:1
+Not found
+ANGLE = 2
+x:3 y:0
+size : 4
+angle : 2
+---------
+Get_ANGLE x:3 y:0 index:0 size:4 angle:2
+Get @ x:5 y:2
+.
+Get_ANGLE x:3 y:0 index:0 size:4 angle:2
+Get @ x:5 y:2
+Not found
+ANGLE = 3
+x:3 y:0
+size : 4
+angle : 3
+---------
+Get_ANGLE x:3 y:0 index:0 size:4 angle:3
+Get @ x:4 y:3
+.
+Get_ANGLE x:3 y:0 index:0 size:4 angle:3
+Get @ x:4 y:3
+Not found
+5
+ANGLE = 0
+x:3 y:0
+size : 5
+angle : 0
+---------
+Get_ANGLE x:3 y:0 index:0 size:5 angle:0
+None
+Get_ANGLE x:3 y:0 index:0 size:5 angle:0
+Not found
+ANGLE = 1
+x:3 y:0
+size : 5
+angle : 1
+---------
+Get_ANGLE x:3 y:0 index:0 size:5 angle:1
+None
+Get_ANGLE x:3 y:0 index:0 size:5 angle:1
+Not found
+ANGLE = 2
+x:3 y:0
+size : 5
+angle : 2
+---------
+Get_ANGLE x:3 y:0 index:0 size:5 angle:2
+Get @ x:6 y:2
+.
+Get_ANGLE x:3 y:0 index:0 size:5 angle:2
+Get @ x:6 y:2
+Not found
+ANGLE = 3
+x:3 y:0
+size : 5
+angle : 3
+---------
+Get_ANGLE x:3 y:0 index:0 size:5 angle:3
+Get @ x:5 y:3
+.
+Get_ANGLE x:3 y:0 index:0 size:5 angle:3
+Get @ x:5 y:3
+Not found
+ANGLE = 4
+x:3 y:0
+size : 5
+angle : 4
+---------
+Get_ANGLE x:3 y:0 index:0 size:5 angle:4
+Get @ x:4 y:4
+.
+Get_ANGLE x:3 y:0 index:0 size:5 angle:4
+Get @ x:4 y:4
+Not found
+6
+ANGLE = 0
+x:3 y:0
+size : 6
+angle : 0
+---------
+Get_ANGLE x:3 y:0 index:0 size:6 angle:0
+None
+Get_ANGLE x:3 y:0 index:0 size:6 angle:0
+Not found
+ANGLE = 1
+x:3 y:0
+size : 6
+angle : 1
+---------
+Get_ANGLE x:3 y:0 index:0 size:6 angle:1
+None
+Get_ANGLE x:3 y:0 index:0 size:6 angle:1
+Not found
+ANGLE = 2
+x:3 y:0
+size : 6
+angle : 2
+---------
+Get_ANGLE x:3 y:0 index:0 size:6 angle:2
+None
+Get_ANGLE x:3 y:0 index:0 size:6 angle:2
+Not found
+ANGLE = 3
+x:3 y:0
+size : 6
+angle : 3
+---------
+Get_ANGLE x:3 y:0 index:0 size:6 angle:3
+Get @ x:6 y:3
+#
+Get_ANGLE x:3 y:0 index:0 size:6 angle:3
+Get @ x:6 y:3
+---------
+Get_ANGLE x:3 y:0 index:1 size:6 angle:3
+Get @ x:0 y:3
+#
+Get_ANGLE x:3 y:0 index:1 size:6 angle:3
+Get @ x:0 y:3
+---------
+Get_ANGLE x:3 y:0 index:2 size:6 angle:3
+Get @ x:6 y:3
+#
+Get_ANGLE x:3 y:0 index:2 size:6 angle:3
+Get @ x:6 y:3
+Found
+New square
+ANGLE = 4
+x:3 y:0
+size : 6
+angle : 4
+---------
+Get_ANGLE x:3 y:0 index:0 size:6 angle:4
+Get @ x:5 y:4
+.
+Get_ANGLE x:3 y:0 index:0 size:6 angle:4
+Get @ x:5 y:4
+Not found
+ANGLE = 5
+x:3 y:0
+size : 6
+angle : 5
+---------
+Get_ANGLE x:3 y:0 index:0 size:6 angle:5
+Get @ x:4 y:5
+.
+Get_ANGLE x:3 y:0 index:0 size:6 angle:5
+Get @ x:4 y:5
+Not found
+1 squares of 6
+a
+Get @ x:4 y:0
+a
+Get @ x:5 y:0
+a
+Get @ x:6 y:0
+1
+ANGLE = 0
+x:6 y:0
+size : 1
+angle : 0
+---------
+Get_ANGLE x:6 y:0 index:0 size:1 angle:0
+None
+Get_ANGLE x:6 y:0 index:0 size:1 angle:0
+Not found
+2
+ANGLE = 0
+x:6 y:0
+size : 2
+angle : 0
+---------
+Get_ANGLE x:6 y:0 index:0 size:2 angle:0
+None
+Get_ANGLE x:6 y:0 index:0 size:2 angle:0
+Not found
+ANGLE = 1
+x:6 y:0
+size : 2
+angle : 1
+---------
+Get_ANGLE x:6 y:0 index:0 size:2 angle:1
+None
+Get_ANGLE x:6 y:0 index:0 size:2 angle:1
+Not found
+3
+ANGLE = 0
+x:6 y:0
+size : 3
+angle : 0
+---------
+Get_ANGLE x:6 y:0 index:0 size:3 angle:0
+None
+Get_ANGLE x:6 y:0 index:0 size:3 angle:0
+Not found
+ANGLE = 1
+x:6 y:0
+size : 3
+angle : 1
+---------
+Get_ANGLE x:6 y:0 index:0 size:3 angle:1
+None
+Get_ANGLE x:6 y:0 index:0 size:3 angle:1
+Not found
+ANGLE = 2
+x:6 y:0
+size : 3
+angle : 2
+---------
+Get_ANGLE x:6 y:0 index:0 size:3 angle:2
+None
+Get_ANGLE x:6 y:0 index:0 size:3 angle:2
+Not found
+4
+ANGLE = 0
+x:6 y:0
+size : 4
+angle : 0
+---------
+Get_ANGLE x:6 y:0 index:0 size:4 angle:0
+None
+Get_ANGLE x:6 y:0 index:0 size:4 angle:0
+Not found
+ANGLE = 1
+x:6 y:0
+size : 4
+angle : 1
+---------
+Get_ANGLE x:6 y:0 index:0 size:4 angle:1
+None
+Get_ANGLE x:6 y:0 index:0 size:4 angle:1
+Not found
+ANGLE = 2
+x:6 y:0
+size : 4
+angle : 2
+---------
+Get_ANGLE x:6 y:0 index:0 size:4 angle:2
+None
+Get_ANGLE x:6 y:0 index:0 size:4 angle:2
+Not found
+ANGLE = 3
+x:6 y:0
+size : 4
+angle : 3
+---------
+Get_ANGLE x:6 y:0 index:0 size:4 angle:3
+None
+Get_ANGLE x:6 y:0 index:0 size:4 angle:3
+Not found
+5
+ANGLE = 0
+x:6 y:0
+size : 5
+angle : 0
+---------
+Get_ANGLE x:6 y:0 index:0 size:5 angle:0
+None
+Get_ANGLE x:6 y:0 index:0 size:5 angle:0
+Not found
+ANGLE = 1
+x:6 y:0
+size : 5
+angle : 1
+---------
+Get_ANGLE x:6 y:0 index:0 size:5 angle:1
+None
+Get_ANGLE x:6 y:0 index:0 size:5 angle:1
+Not found
+ANGLE = 2
+x:6 y:0
+size : 5
+angle : 2
+---------
+Get_ANGLE x:6 y:0 index:0 size:5 angle:2
+None
+Get_ANGLE x:6 y:0 index:0 size:5 angle:2
+Not found
+ANGLE = 3
+x:6 y:0
+size : 5
+angle : 3
+---------
+Get_ANGLE x:6 y:0 index:0 size:5 angle:3
+None
+Get_ANGLE x:6 y:0 index:0 size:5 angle:3
+Not found
+ANGLE = 4
+x:6 y:0
+size : 5
+angle : 4
+---------
+Get_ANGLE x:6 y:0 index:0 size:5 angle:4
+None
+Get_ANGLE x:6 y:0 index:0 size:5 angle:4
+Not found
+6
+ANGLE = 0
+x:6 y:0
+size : 6
+angle : 0
+---------
+Get_ANGLE x:6 y:0 index:0 size:6 angle:0
+None
+Get_ANGLE x:6 y:0 index:0 size:6 angle:0
+Not found
+ANGLE = 1
+x:6 y:0
+size : 6
+angle : 1
+---------
+Get_ANGLE x:6 y:0 index:0 size:6 angle:1
+None
+Get_ANGLE x:6 y:0 index:0 size:6 angle:1
+Not found
+ANGLE = 2
+x:6 y:0
+size : 6
+angle : 2
+---------
+Get_ANGLE x:6 y:0 index:0 size:6 angle:2
+None
+Get_ANGLE x:6 y:0 index:0 size:6 angle:2
+Not found
+ANGLE = 3
+x:6 y:0
+size : 6
+angle : 3
+---------
+Get_ANGLE x:6 y:0 index:0 size:6 angle:3
+None
+Get_ANGLE x:6 y:0 index:0 size:6 angle:3
+Not found
+ANGLE = 4
+x:6 y:0
+size : 6
+angle : 4
+---------
+Get_ANGLE x:6 y:0 index:0 size:6 angle:4
+None
+Get_ANGLE x:6 y:0 index:0 size:6 angle:4
+Not found
+ANGLE = 5
+x:6 y:0
+size : 6
+angle : 5
+---------
+Get_ANGLE x:6 y:0 index:0 size:6 angle:5
+None
+Get_ANGLE x:6 y:0 index:0 size:6 angle:5
+Not found
+a
+Get @ x:0 y:1
+a
+Get @ x:1 y:1
+a
+Get @ x:2 y:1
+a
+Get @ x:3 y:1
+a
+Get @ x:4 y:1
+a
+Get @ x:5 y:1
+a
+Get @ x:6 y:1
+a
+Get @ x:0 y:2
+a
+Get @ x:1 y:2
+a
+Get @ x:2 y:2
+a
+Get @ x:3 y:2
+a
+Get @ x:4 y:2
+a
+Get @ x:5 y:2
+a
+Get @ x:6 y:2
+a
+Get @ x:0 y:3
+1
+ANGLE = 0
+x:0 y:3
+size : 1
+angle : 0
+---------
+Get_ANGLE x:0 y:3 index:0 size:1 angle:0
+Get @ x:1 y:3
+.
+Get_ANGLE x:0 y:3 index:0 size:1 angle:0
+Get @ x:1 y:3
+Not found
+2
+ANGLE = 0
+x:0 y:3
+size : 2
+angle : 0
+---------
+Get_ANGLE x:0 y:3 index:0 size:2 angle:0
+Get @ x:2 y:3
+.
+Get_ANGLE x:0 y:3 index:0 size:2 angle:0
+Get @ x:2 y:3
+Not found
+ANGLE = 1
+x:0 y:3
+size : 2
+angle : 1
+---------
+Get_ANGLE x:0 y:3 index:0 size:2 angle:1
+Get @ x:1 y:4
+.
+Get_ANGLE x:0 y:3 index:0 size:2 angle:1
+Get @ x:1 y:4
+Not found
+3
+ANGLE = 0
+x:0 y:3
+size : 3
+angle : 0
+---------
+Get_ANGLE x:0 y:3 index:0 size:3 angle:0
+Get @ x:3 y:3
+#
+Get_ANGLE x:0 y:3 index:0 size:3 angle:0
+Get @ x:3 y:3
+---------
+Get_ANGLE x:0 y:3 index:1 size:3 angle:0
+Get @ x:0 y:6
+#
+Get_ANGLE x:0 y:3 index:1 size:3 angle:0
+Get @ x:0 y:6
+---------
+Get_ANGLE x:0 y:3 index:2 size:3 angle:0
+Get @ x:3 y:6
+#
+Get_ANGLE x:0 y:3 index:2 size:3 angle:0
+Get @ x:3 y:6
+Found
+New square
+ANGLE = 1
+x:0 y:3
+size : 3
+angle : 1
+---------
+Get_ANGLE x:0 y:3 index:0 size:3 angle:1
+Get @ x:2 y:4
+.
+Get_ANGLE x:0 y:3 index:0 size:3 angle:1
+Get @ x:2 y:4
+Not found
+ANGLE = 2
+x:0 y:3
+size : 3
+angle : 2
+---------
+Get_ANGLE x:0 y:3 index:0 size:3 angle:2
+Get @ x:1 y:5
+.
+Get_ANGLE x:0 y:3 index:0 size:3 angle:2
+Get @ x:1 y:5
+Not found
+1 squares of 3
+4
+ANGLE = 0
+x:0 y:3
+size : 4
+angle : 0
+---------
+Get_ANGLE x:0 y:3 index:0 size:4 angle:0
+Get @ x:4 y:3
+.
+Get_ANGLE x:0 y:3 index:0 size:4 angle:0
+Get @ x:4 y:3
+Not found
+ANGLE = 1
+x:0 y:3
+size : 4
+angle : 1
+---------
+Get_ANGLE x:0 y:3 index:0 size:4 angle:1
+Get @ x:3 y:4
+.
+Get_ANGLE x:0 y:3 index:0 size:4 angle:1
+Get @ x:3 y:4
+Not found
+ANGLE = 2
+x:0 y:3
+size : 4
+angle : 2
+---------
+Get_ANGLE x:0 y:3 index:0 size:4 angle:2
+Get @ x:2 y:5
+.
+Get_ANGLE x:0 y:3 index:0 size:4 angle:2
+Get @ x:2 y:5
+Not found
+ANGLE = 3
+x:0 y:3
+size : 4
+angle : 3
+---------
+Get_ANGLE x:0 y:3 index:0 size:4 angle:3
+Get @ x:1 y:6
+.
+Get_ANGLE x:0 y:3 index:0 size:4 angle:3
+Get @ x:1 y:6
+Not found
+5
+ANGLE = 0
+x:0 y:3
+size : 5
+angle : 0
+---------
+Get_ANGLE x:0 y:3 index:0 size:5 angle:0
+Get @ x:5 y:3
+.
+Get_ANGLE x:0 y:3 index:0 size:5 angle:0
+Get @ x:5 y:3
+Not found
+ANGLE = 1
+x:0 y:3
+size : 5
+angle : 1
+---------
+Get_ANGLE x:0 y:3 index:0 size:5 angle:1
+Get @ x:4 y:4
+.
+Get_ANGLE x:0 y:3 index:0 size:5 angle:1
+Get @ x:4 y:4
+Not found
+ANGLE = 2
+x:0 y:3
+size : 5
+angle : 2
+---------
+Get_ANGLE x:0 y:3 index:0 size:5 angle:2
+Get @ x:3 y:5
+.
+Get_ANGLE x:0 y:3 index:0 size:5 angle:2
+Get @ x:3 y:5
+Not found
+ANGLE = 3
+x:0 y:3
+size : 5
+angle : 3
+---------
+Get_ANGLE x:0 y:3 index:0 size:5 angle:3
+Get @ x:2 y:6
+.
+Get_ANGLE x:0 y:3 index:0 size:5 angle:3
+Get @ x:2 y:6
+Not found
+ANGLE = 4
+x:0 y:3
+size : 5
+angle : 4
+---------
+Get_ANGLE x:0 y:3 index:0 size:5 angle:4
+None
+Get_ANGLE x:0 y:3 index:0 size:5 angle:4
+Not found
+6
+ANGLE = 0
+x:0 y:3
+size : 6
+angle : 0
+---------
+Get_ANGLE x:0 y:3 index:0 size:6 angle:0
+Get @ x:6 y:3
+#
+Get_ANGLE x:0 y:3 index:0 size:6 angle:0
+Get @ x:6 y:3
+---------
+Get_ANGLE x:0 y:3 index:1 size:6 angle:0
+None
+Get_ANGLE x:0 y:3 index:1 size:6 angle:0
+Not found
+ANGLE = 1
+x:0 y:3
+size : 6
+angle : 1
+---------
+Get_ANGLE x:0 y:3 index:0 size:6 angle:1
+Get @ x:5 y:4
+.
+Get_ANGLE x:0 y:3 index:0 size:6 angle:1
+Get @ x:5 y:4
+Not found
+ANGLE = 2
+x:0 y:3
+size : 6
+angle : 2
+---------
+Get_ANGLE x:0 y:3 index:0 size:6 angle:2
+Get @ x:4 y:5
+.
+Get_ANGLE x:0 y:3 index:0 size:6 angle:2
+Get @ x:4 y:5
+Not found
+ANGLE = 3
+x:0 y:3
+size : 6
+angle : 3
+---------
+Get_ANGLE x:0 y:3 index:0 size:6 angle:3
+Get @ x:3 y:6
+#
+Get_ANGLE x:0 y:3 index:0 size:6 angle:3
+Get @ x:3 y:6
+---------
+Get_ANGLE x:0 y:3 index:1 size:6 angle:3
+None
+Get_ANGLE x:0 y:3 index:1 size:6 angle:3
+Not found
+ANGLE = 4
+x:0 y:3
+size : 6
+angle : 4
+---------
+Get_ANGLE x:0 y:3 index:0 size:6 angle:4
+None
+Get_ANGLE x:0 y:3 index:0 size:6 angle:4
+Not found
+ANGLE = 5
+x:0 y:3
+size : 6
+angle : 5
+---------
+Get_ANGLE x:0 y:3 index:0 size:6 angle:5
+None
+Get_ANGLE x:0 y:3 index:0 size:6 angle:5
+Not found
+a
+Get @ x:1 y:3
+a
+Get @ x:2 y:3
+a
+Get @ x:3 y:3
+1
+ANGLE = 0
+x:3 y:3
+size : 1
+angle : 0
+---------
+Get_ANGLE x:3 y:3 index:0 size:1 angle:0
+Get @ x:4 y:3
+.
+Get_ANGLE x:3 y:3 index:0 size:1 angle:0
+Get @ x:4 y:3
+Not found
+2
+ANGLE = 0
+x:3 y:3
+size : 2
+angle : 0
+---------
+Get_ANGLE x:3 y:3 index:0 size:2 angle:0
+Get @ x:5 y:3
+.
+Get_ANGLE x:3 y:3 index:0 size:2 angle:0
+Get @ x:5 y:3
+Not found
+ANGLE = 1
+x:3 y:3
+size : 2
+angle : 1
+---------
+Get_ANGLE x:3 y:3 index:0 size:2 angle:1
+Get @ x:4 y:4
+.
+Get_ANGLE x:3 y:3 index:0 size:2 angle:1
+Get @ x:4 y:4
+Not found
+3
+ANGLE = 0
+x:3 y:3
+size : 3
+angle : 0
+---------
+Get_ANGLE x:3 y:3 index:0 size:3 angle:0
+Get @ x:6 y:3
+#
+Get_ANGLE x:3 y:3 index:0 size:3 angle:0
+Get @ x:6 y:3
+---------
+Get_ANGLE x:3 y:3 index:1 size:3 angle:0
+Get @ x:3 y:6
+#
+Get_ANGLE x:3 y:3 index:1 size:3 angle:0
+Get @ x:3 y:6
+---------
+Get_ANGLE x:3 y:3 index:2 size:3 angle:0
+Get @ x:6 y:6
+#
+Get_ANGLE x:3 y:3 index:2 size:3 angle:0
+Get @ x:6 y:6
+Found
+New square
+ANGLE = 1
+x:3 y:3
+size : 3
+angle : 1
+---------
+Get_ANGLE x:3 y:3 index:0 size:3 angle:1
+Get @ x:5 y:4
+.
+Get_ANGLE x:3 y:3 index:0 size:3 angle:1
+Get @ x:5 y:4
+Not found
+ANGLE = 2
+x:3 y:3
+size : 3
+angle : 2
+---------
+Get_ANGLE x:3 y:3 index:0 size:3 angle:2
+Get @ x:4 y:5
+.
+Get_ANGLE x:3 y:3 index:0 size:3 angle:2
+Get @ x:4 y:5
+Not found
+1 squares of 3
+4
+ANGLE = 0
+x:3 y:3
+size : 4
+angle : 0
+---------
+Get_ANGLE x:3 y:3 index:0 size:4 angle:0
+None
+Get_ANGLE x:3 y:3 index:0 size:4 angle:0
+Not found
+ANGLE = 1
+x:3 y:3
+size : 4
+angle : 1
+---------
+Get_ANGLE x:3 y:3 index:0 size:4 angle:1
+Get @ x:6 y:4
+.
+Get_ANGLE x:3 y:3 index:0 size:4 angle:1
+Get @ x:6 y:4
+Not found
+ANGLE = 2
+x:3 y:3
+size : 4
+angle : 2
+---------
+Get_ANGLE x:3 y:3 index:0 size:4 angle:2
+Get @ x:5 y:5
+.
+Get_ANGLE x:3 y:3 index:0 size:4 angle:2
+Get @ x:5 y:5
+Not found
+ANGLE = 3
+x:3 y:3
+size : 4
+angle : 3
+---------
+Get_ANGLE x:3 y:3 index:0 size:4 angle:3
+Get @ x:4 y:6
+.
+Get_ANGLE x:3 y:3 index:0 size:4 angle:3
+Get @ x:4 y:6
+Not found
+5
+ANGLE = 0
+x:3 y:3
+size : 5
+angle : 0
+---------
+Get_ANGLE x:3 y:3 index:0 size:5 angle:0
+None
+Get_ANGLE x:3 y:3 index:0 size:5 angle:0
+Not found
+ANGLE = 1
+x:3 y:3
+size : 5
+angle : 1
+---------
+Get_ANGLE x:3 y:3 index:0 size:5 angle:1
+None
+Get_ANGLE x:3 y:3 index:0 size:5 angle:1
+Not found
+ANGLE = 2
+x:3 y:3
+size : 5
+angle : 2
+---------
+Get_ANGLE x:3 y:3 index:0 size:5 angle:2
+Get @ x:6 y:5
+.
+Get_ANGLE x:3 y:3 index:0 size:5 angle:2
+Get @ x:6 y:5
+Not found
+ANGLE = 3
+x:3 y:3
+size : 5
+angle : 3
+---------
+Get_ANGLE x:3 y:3 index:0 size:5 angle:3
+Get @ x:5 y:6
+.
+Get_ANGLE x:3 y:3 index:0 size:5 angle:3
+Get @ x:5 y:6
+Not found
+ANGLE = 4
+x:3 y:3
+size : 5
+angle : 4
+---------
+Get_ANGLE x:3 y:3 index:0 size:5 angle:4
+None
+Get_ANGLE x:3 y:3 index:0 size:5 angle:4
+Not found
+6
+ANGLE = 0
+x:3 y:3
+size : 6
+angle : 0
+---------
+Get_ANGLE x:3 y:3 index:0 size:6 angle:0
+None
+Get_ANGLE x:3 y:3 index:0 size:6 angle:0
+Not found
+ANGLE = 1
+x:3 y:3
+size : 6
+angle : 1
+---------
+Get_ANGLE x:3 y:3 index:0 size:6 angle:1
+None
+Get_ANGLE x:3 y:3 index:0 size:6 angle:1
+Not found
+ANGLE = 2
+x:3 y:3
+size : 6
+angle : 2
+---------
+Get_ANGLE x:3 y:3 index:0 size:6 angle:2
+None
+Get_ANGLE x:3 y:3 index:0 size:6 angle:2
+Not found
+ANGLE = 3
+x:3 y:3
+size : 6
+angle : 3
+---------
+Get_ANGLE x:3 y:3 index:0 size:6 angle:3
+Get @ x:6 y:6
+#
+Get_ANGLE x:3 y:3 index:0 size:6 angle:3
+Get @ x:6 y:6
+---------
+Get_ANGLE x:3 y:3 index:1 size:6 angle:3
+Get @ x:0 y:6
+#
+Get_ANGLE x:3 y:3 index:1 size:6 angle:3
+Get @ x:0 y:6
+---------
+Get_ANGLE x:3 y:3 index:2 size:6 angle:3
+Get @ x:6 y:6
+#
+Get_ANGLE x:3 y:3 index:2 size:6 angle:3
+Get @ x:6 y:6
+Found
+New square
+ANGLE = 4
+x:3 y:3
+size : 6
+angle : 4
+---------
+Get_ANGLE x:3 y:3 index:0 size:6 angle:4
+None
+Get_ANGLE x:3 y:3 index:0 size:6 angle:4
+Not found
+ANGLE = 5
+x:3 y:3
+size : 6
+angle : 5
+---------
+Get_ANGLE x:3 y:3 index:0 size:6 angle:5
+None
+Get_ANGLE x:3 y:3 index:0 size:6 angle:5
+Not found
+1 squares of 6
+a
+Get @ x:4 y:3
+a
+Get @ x:5 y:3
+a
+Get @ x:6 y:3
+1
+ANGLE = 0
+x:6 y:3
+size : 1
+angle : 0
+---------
+Get_ANGLE x:6 y:3 index:0 size:1 angle:0
+None
+Get_ANGLE x:6 y:3 index:0 size:1 angle:0
+Not found
+2
+ANGLE = 0
+x:6 y:3
+size : 2
+angle : 0
+---------
+Get_ANGLE x:6 y:3 index:0 size:2 angle:0
+None
+Get_ANGLE x:6 y:3 index:0 size:2 angle:0
+Not found
+ANGLE = 1
+x:6 y:3
+size : 2
+angle : 1
+---------
+Get_ANGLE x:6 y:3 index:0 size:2 angle:1
+None
+Get_ANGLE x:6 y:3 index:0 size:2 angle:1
+Not found
+3
+ANGLE = 0
+x:6 y:3
+size : 3
+angle : 0
+---------
+Get_ANGLE x:6 y:3 index:0 size:3 angle:0
+None
+Get_ANGLE x:6 y:3 index:0 size:3 angle:0
+Not found
+ANGLE = 1
+x:6 y:3
+size : 3
+angle : 1
+---------
+Get_ANGLE x:6 y:3 index:0 size:3 angle:1
+None
+Get_ANGLE x:6 y:3 index:0 size:3 angle:1
+Not found
+ANGLE = 2
+x:6 y:3
+size : 3
+angle : 2
+---------
+Get_ANGLE x:6 y:3 index:0 size:3 angle:2
+None
+Get_ANGLE x:6 y:3 index:0 size:3 angle:2
+Not found
+4
+ANGLE = 0
+x:6 y:3
+size : 4
+angle : 0
+---------
+Get_ANGLE x:6 y:3 index:0 size:4 angle:0
+None
+Get_ANGLE x:6 y:3 index:0 size:4 angle:0
+Not found
+ANGLE = 1
+x:6 y:3
+size : 4
+angle : 1
+---------
+Get_ANGLE x:6 y:3 index:0 size:4 angle:1
+None
+Get_ANGLE x:6 y:3 index:0 size:4 angle:1
+Not found
+ANGLE = 2
+x:6 y:3
+size : 4
+angle : 2
+---------
+Get_ANGLE x:6 y:3 index:0 size:4 angle:2
+None
+Get_ANGLE x:6 y:3 index:0 size:4 angle:2
+Not found
+ANGLE = 3
+x:6 y:3
+size : 4
+angle : 3
+---------
+Get_ANGLE x:6 y:3 index:0 size:4 angle:3
+None
+Get_ANGLE x:6 y:3 index:0 size:4 angle:3
+Not found
+5
+ANGLE = 0
+x:6 y:3
+size : 5
+angle : 0
+---------
+Get_ANGLE x:6 y:3 index:0 size:5 angle:0
+None
+Get_ANGLE x:6 y:3 index:0 size:5 angle:0
+Not found
+ANGLE = 1
+x:6 y:3
+size : 5
+angle : 1
+---------
+Get_ANGLE x:6 y:3 index:0 size:5 angle:1
+None
+Get_ANGLE x:6 y:3 index:0 size:5 angle:1
+Not found
+ANGLE = 2
+x:6 y:3
+size : 5
+angle : 2
+---------
+Get_ANGLE x:6 y:3 index:0 size:5 angle:2
+None
+Get_ANGLE x:6 y:3 index:0 size:5 angle:2
+Not found
+ANGLE = 3
+x:6 y:3
+size : 5
+angle : 3
+---------
+Get_ANGLE x:6 y:3 index:0 size:5 angle:3
+None
+Get_ANGLE x:6 y:3 index:0 size:5 angle:3
+Not found
+ANGLE = 4
+x:6 y:3
+size : 5
+angle : 4
+---------
+Get_ANGLE x:6 y:3 index:0 size:5 angle:4
+None
+Get_ANGLE x:6 y:3 index:0 size:5 angle:4
+Not found
+6
+ANGLE = 0
+x:6 y:3
+size : 6
+angle : 0
+---------
+Get_ANGLE x:6 y:3 index:0 size:6 angle:0
+None
+Get_ANGLE x:6 y:3 index:0 size:6 angle:0
+Not found
+ANGLE = 1
+x:6 y:3
+size : 6
+angle : 1
+---------
+Get_ANGLE x:6 y:3 index:0 size:6 angle:1
+None
+Get_ANGLE x:6 y:3 index:0 size:6 angle:1
+Not found
+ANGLE = 2
+x:6 y:3
+size : 6
+angle : 2
+---------
+Get_ANGLE x:6 y:3 index:0 size:6 angle:2
+None
+Get_ANGLE x:6 y:3 index:0 size:6 angle:2
+Not found
+ANGLE = 3
+x:6 y:3
+size : 6
+angle : 3
+---------
+Get_ANGLE x:6 y:3 index:0 size:6 angle:3
+None
+Get_ANGLE x:6 y:3 index:0 size:6 angle:3
+Not found
+ANGLE = 4
+x:6 y:3
+size : 6
+angle : 4
+---------
+Get_ANGLE x:6 y:3 index:0 size:6 angle:4
+None
+Get_ANGLE x:6 y:3 index:0 size:6 angle:4
+Not found
+ANGLE = 5
+x:6 y:3
+size : 6
+angle : 5
+---------
+Get_ANGLE x:6 y:3 index:0 size:6 angle:5
+None
+Get_ANGLE x:6 y:3 index:0 size:6 angle:5
+Not found
+a
+Get @ x:0 y:4
+a
+Get @ x:1 y:4
+a
+Get @ x:2 y:4
+a
+Get @ x:3 y:4
+a
+Get @ x:4 y:4
+a
+Get @ x:5 y:4
+a
+Get @ x:6 y:4
+a
+Get @ x:0 y:5
+a
+Get @ x:1 y:5
+a
+Get @ x:2 y:5
+a
+Get @ x:3 y:5
+a
+Get @ x:4 y:5
+a
+Get @ x:5 y:5
+a
+Get @ x:6 y:5
+a
+Get @ x:0 y:6
+1
+ANGLE = 0
+x:0 y:6
+size : 1
+angle : 0
+---------
+Get_ANGLE x:0 y:6 index:0 size:1 angle:0
+Get @ x:1 y:6
+.
+Get_ANGLE x:0 y:6 index:0 size:1 angle:0
+Get @ x:1 y:6
+Not found
+2
+ANGLE = 0
+x:0 y:6
+size : 2
+angle : 0
+---------
+Get_ANGLE x:0 y:6 index:0 size:2 angle:0
+Get @ x:2 y:6
+.
+Get_ANGLE x:0 y:6 index:0 size:2 angle:0
+Get @ x:2 y:6
+Not found
+ANGLE = 1
+x:0 y:6
+size : 2
+angle : 1
+---------
+Get_ANGLE x:0 y:6 index:0 size:2 angle:1
+None
+Get_ANGLE x:0 y:6 index:0 size:2 angle:1
+Not found
+3
+ANGLE = 0
+x:0 y:6
+size : 3
+angle : 0
+---------
+Get_ANGLE x:0 y:6 index:0 size:3 angle:0
+Get @ x:3 y:6
+#
+Get_ANGLE x:0 y:6 index:0 size:3 angle:0
+Get @ x:3 y:6
+---------
+Get_ANGLE x:0 y:6 index:1 size:3 angle:0
+None
+Get_ANGLE x:0 y:6 index:1 size:3 angle:0
+Not found
+ANGLE = 1
+x:0 y:6
+size : 3
+angle : 1
+---------
+Get_ANGLE x:0 y:6 index:0 size:3 angle:1
+None
+Get_ANGLE x:0 y:6 index:0 size:3 angle:1
+Not found
+ANGLE = 2
+x:0 y:6
+size : 3
+angle : 2
+---------
+Get_ANGLE x:0 y:6 index:0 size:3 angle:2
+None
+Get_ANGLE x:0 y:6 index:0 size:3 angle:2
+Not found
+4
+ANGLE = 0
+x:0 y:6
+size : 4
+angle : 0
+---------
+Get_ANGLE x:0 y:6 index:0 size:4 angle:0
+Get @ x:4 y:6
+.
+Get_ANGLE x:0 y:6 index:0 size:4 angle:0
+Get @ x:4 y:6
+Not found
+ANGLE = 1
+x:0 y:6
+size : 4
+angle : 1
+---------
+Get_ANGLE x:0 y:6 index:0 size:4 angle:1
+None
+Get_ANGLE x:0 y:6 index:0 size:4 angle:1
+Not found
+ANGLE = 2
+x:0 y:6
+size : 4
+angle : 2
+---------
+Get_ANGLE x:0 y:6 index:0 size:4 angle:2
+None
+Get_ANGLE x:0 y:6 index:0 size:4 angle:2
+Not found
+ANGLE = 3
+x:0 y:6
+size : 4
+angle : 3
+---------
+Get_ANGLE x:0 y:6 index:0 size:4 angle:3
+None
+Get_ANGLE x:0 y:6 index:0 size:4 angle:3
+Not found
+5
+ANGLE = 0
+x:0 y:6
+size : 5
+angle : 0
+---------
+Get_ANGLE x:0 y:6 index:0 size:5 angle:0
+Get @ x:5 y:6
+.
+Get_ANGLE x:0 y:6 index:0 size:5 angle:0
+Get @ x:5 y:6
+Not found
+ANGLE = 1
+x:0 y:6
+size : 5
+angle : 1
+---------
+Get_ANGLE x:0 y:6 index:0 size:5 angle:1
+None
+Get_ANGLE x:0 y:6 index:0 size:5 angle:1
+Not found
+ANGLE = 2
+x:0 y:6
+size : 5
+angle : 2
+---------
+Get_ANGLE x:0 y:6 index:0 size:5 angle:2
+None
+Get_ANGLE x:0 y:6 index:0 size:5 angle:2
+Not found
+ANGLE = 3
+x:0 y:6
+size : 5
+angle : 3
+---------
+Get_ANGLE x:0 y:6 index:0 size:5 angle:3
+None
+Get_ANGLE x:0 y:6 index:0 size:5 angle:3
+Not found
+ANGLE = 4
+x:0 y:6
+size : 5
+angle : 4
+---------
+Get_ANGLE x:0 y:6 index:0 size:5 angle:4
+None
+Get_ANGLE x:0 y:6 index:0 size:5 angle:4
+Not found
+6
+ANGLE = 0
+x:0 y:6
+size : 6
+angle : 0
+---------
+Get_ANGLE x:0 y:6 index:0 size:6 angle:0
+Get @ x:6 y:6
+#
+Get_ANGLE x:0 y:6 index:0 size:6 angle:0
+Get @ x:6 y:6
+---------
+Get_ANGLE x:0 y:6 index:1 size:6 angle:0
+None
+Get_ANGLE x:0 y:6 index:1 size:6 angle:0
+Not found
+ANGLE = 1
+x:0 y:6
+size : 6
+angle : 1
+---------
+Get_ANGLE x:0 y:6 index:0 size:6 angle:1
+None
+Get_ANGLE x:0 y:6 index:0 size:6 angle:1
+Not found
+ANGLE = 2
+x:0 y:6
+size : 6
+angle : 2
+---------
+Get_ANGLE x:0 y:6 index:0 size:6 angle:2
+None
+Get_ANGLE x:0 y:6 index:0 size:6 angle:2
+Not found
+ANGLE = 3
+x:0 y:6
+size : 6
+angle : 3
+---------
+Get_ANGLE x:0 y:6 index:0 size:6 angle:3
+None
+Get_ANGLE x:0 y:6 index:0 size:6 angle:3
+Not found
+ANGLE = 4
+x:0 y:6
+size : 6
+angle : 4
+---------
+Get_ANGLE x:0 y:6 index:0 size:6 angle:4
+None
+Get_ANGLE x:0 y:6 index:0 size:6 angle:4
+Not found
+ANGLE = 5
+x:0 y:6
+size : 6
+angle : 5
+---------
+Get_ANGLE x:0 y:6 index:0 size:6 angle:5
+None
+Get_ANGLE x:0 y:6 index:0 size:6 angle:5
+Not found
+a
+Get @ x:1 y:6
+a
+Get @ x:2 y:6
+a
+Get @ x:3 y:6
+1
+ANGLE = 0
+x:3 y:6
+size : 1
+angle : 0
+---------
+Get_ANGLE x:3 y:6 index:0 size:1 angle:0
+Get @ x:4 y:6
+.
+Get_ANGLE x:3 y:6 index:0 size:1 angle:0
+Get @ x:4 y:6
+Not found
+2
+ANGLE = 0
+x:3 y:6
+size : 2
+angle : 0
+---------
+Get_ANGLE x:3 y:6 index:0 size:2 angle:0
+Get @ x:5 y:6
+.
+Get_ANGLE x:3 y:6 index:0 size:2 angle:0
+Get @ x:5 y:6
+Not found
+ANGLE = 1
+x:3 y:6
+size : 2
+angle : 1
+---------
+Get_ANGLE x:3 y:6 index:0 size:2 angle:1
+None
+Get_ANGLE x:3 y:6 index:0 size:2 angle:1
+Not found
+3
+ANGLE = 0
+x:3 y:6
+size : 3
+angle : 0
+---------
+Get_ANGLE x:3 y:6 index:0 size:3 angle:0
+Get @ x:6 y:6
+#
+Get_ANGLE x:3 y:6 index:0 size:3 angle:0
+Get @ x:6 y:6
+---------
+Get_ANGLE x:3 y:6 index:1 size:3 angle:0
+None
+Get_ANGLE x:3 y:6 index:1 size:3 angle:0
+Not found
+ANGLE = 1
+x:3 y:6
+size : 3
+angle : 1
+---------
+Get_ANGLE x:3 y:6 index:0 size:3 angle:1
+None
+Get_ANGLE x:3 y:6 index:0 size:3 angle:1
+Not found
+ANGLE = 2
+x:3 y:6
+size : 3
+angle : 2
+---------
+Get_ANGLE x:3 y:6 index:0 size:3 angle:2
+None
+Get_ANGLE x:3 y:6 index:0 size:3 angle:2
+Not found
+4
+ANGLE = 0
+x:3 y:6
+size : 4
+angle : 0
+---------
+Get_ANGLE x:3 y:6 index:0 size:4 angle:0
+None
+Get_ANGLE x:3 y:6 index:0 size:4 angle:0
+Not found
+ANGLE = 1
+x:3 y:6
+size : 4
+angle : 1
+---------
+Get_ANGLE x:3 y:6 index:0 size:4 angle:1
+None
+Get_ANGLE x:3 y:6 index:0 size:4 angle:1
+Not found
+ANGLE = 2
+x:3 y:6
+size : 4
+angle : 2
+---------
+Get_ANGLE x:3 y:6 index:0 size:4 angle:2
+None
+Get_ANGLE x:3 y:6 index:0 size:4 angle:2
+Not found
+ANGLE = 3
+x:3 y:6
+size : 4
+angle : 3
+---------
+Get_ANGLE x:3 y:6 index:0 size:4 angle:3
+None
+Get_ANGLE x:3 y:6 index:0 size:4 angle:3
+Not found
+5
+ANGLE = 0
+x:3 y:6
+size : 5
+angle : 0
+---------
+Get_ANGLE x:3 y:6 index:0 size:5 angle:0
+None
+Get_ANGLE x:3 y:6 index:0 size:5 angle:0
+Not found
+ANGLE = 1
+x:3 y:6
+size : 5
+angle : 1
+---------
+Get_ANGLE x:3 y:6 index:0 size:5 angle:1
+None
+Get_ANGLE x:3 y:6 index:0 size:5 angle:1
+Not found
+ANGLE = 2
+x:3 y:6
+size : 5
+angle : 2
+---------
+Get_ANGLE x:3 y:6 index:0 size:5 angle:2
+None
+Get_ANGLE x:3 y:6 index:0 size:5 angle:2
+Not found
+ANGLE = 3
+x:3 y:6
+size : 5
+angle : 3
+---------
+Get_ANGLE x:3 y:6 index:0 size:5 angle:3
+None
+Get_ANGLE x:3 y:6 index:0 size:5 angle:3
+Not found
+ANGLE = 4
+x:3 y:6
+size : 5
+angle : 4
+---------
+Get_ANGLE x:3 y:6 index:0 size:5 angle:4
+None
+Get_ANGLE x:3 y:6 index:0 size:5 angle:4
+Not found
+6
+ANGLE = 0
+x:3 y:6
+size : 6
+angle : 0
+---------
+Get_ANGLE x:3 y:6 index:0 size:6 angle:0
+None
+Get_ANGLE x:3 y:6 index:0 size:6 angle:0
+Not found
+ANGLE = 1
+x:3 y:6
+size : 6
+angle : 1
+---------
+Get_ANGLE x:3 y:6 index:0 size:6 angle:1
+None
+Get_ANGLE x:3 y:6 index:0 size:6 angle:1
+Not found
+ANGLE = 2
+x:3 y:6
+size : 6
+angle : 2
+---------
+Get_ANGLE x:3 y:6 index:0 size:6 angle:2
+None
+Get_ANGLE x:3 y:6 index:0 size:6 angle:2
+Not found
+ANGLE = 3
+x:3 y:6
+size : 6
+angle : 3
+---------
+Get_ANGLE x:3 y:6 index:0 size:6 angle:3
+None
+Get_ANGLE x:3 y:6 index:0 size:6 angle:3
+Not found
+ANGLE = 4
+x:3 y:6
+size : 6
+angle : 4
+---------
+Get_ANGLE x:3 y:6 index:0 size:6 angle:4
+None
+Get_ANGLE x:3 y:6 index:0 size:6 angle:4
+Not found
+ANGLE = 5
+x:3 y:6
+size : 6
+angle : 5
+---------
+Get_ANGLE x:3 y:6 index:0 size:6 angle:5
+None
+Get_ANGLE x:3 y:6 index:0 size:6 angle:5
+Not found
+a
+Get @ x:4 y:6
+a
+Get @ x:5 y:6
+a
+Get @ x:6 y:6
+1
+ANGLE = 0
+x:6 y:6
+size : 1
+angle : 0
+---------
+Get_ANGLE x:6 y:6 index:0 size:1 angle:0
+None
+Get_ANGLE x:6 y:6 index:0 size:1 angle:0
+Not found
+2
+ANGLE = 0
+x:6 y:6
+size : 2
+angle : 0
+---------
+Get_ANGLE x:6 y:6 index:0 size:2 angle:0
+None
+Get_ANGLE x:6 y:6 index:0 size:2 angle:0
+Not found
+ANGLE = 1
+x:6 y:6
+size : 2
+angle : 1
+---------
+Get_ANGLE x:6 y:6 index:0 size:2 angle:1
+None
+Get_ANGLE x:6 y:6 index:0 size:2 angle:1
+Not found
+3
+ANGLE = 0
+x:6 y:6
+size : 3
+angle : 0
+---------
+Get_ANGLE x:6 y:6 index:0 size:3 angle:0
+None
+Get_ANGLE x:6 y:6 index:0 size:3 angle:0
+Not found
+ANGLE = 1
+x:6 y:6
+size : 3
+angle : 1
+---------
+Get_ANGLE x:6 y:6 index:0 size:3 angle:1
+None
+Get_ANGLE x:6 y:6 index:0 size:3 angle:1
+Not found
+ANGLE = 2
+x:6 y:6
+size : 3
+angle : 2
+---------
+Get_ANGLE x:6 y:6 index:0 size:3 angle:2
+None
+Get_ANGLE x:6 y:6 index:0 size:3 angle:2
+Not found
+4
+ANGLE = 0
+x:6 y:6
+size : 4
+angle : 0
+---------
+Get_ANGLE x:6 y:6 index:0 size:4 angle:0
+None
+Get_ANGLE x:6 y:6 index:0 size:4 angle:0
+Not found
+ANGLE = 1
+x:6 y:6
+size : 4
+angle : 1
+---------
+Get_ANGLE x:6 y:6 index:0 size:4 angle:1
+None
+Get_ANGLE x:6 y:6 index:0 size:4 angle:1
+Not found
+ANGLE = 2
+x:6 y:6
+size : 4
+angle : 2
+---------
+Get_ANGLE x:6 y:6 index:0 size:4 angle:2
+None
+Get_ANGLE x:6 y:6 index:0 size:4 angle:2
+Not found
+ANGLE = 3
+x:6 y:6
+size : 4
+angle : 3
+---------
+Get_ANGLE x:6 y:6 index:0 size:4 angle:3
+None
+Get_ANGLE x:6 y:6 index:0 size:4 angle:3
+Not found
+5
+ANGLE = 0
+x:6 y:6
+size : 5
+angle : 0
+---------
+Get_ANGLE x:6 y:6 index:0 size:5 angle:0
+None
+Get_ANGLE x:6 y:6 index:0 size:5 angle:0
+Not found
+ANGLE = 1
+x:6 y:6
+size : 5
+angle : 1
+---------
+Get_ANGLE x:6 y:6 index:0 size:5 angle:1
+None
+Get_ANGLE x:6 y:6 index:0 size:5 angle:1
+Not found
+ANGLE = 2
+x:6 y:6
+size : 5
+angle : 2
+---------
+Get_ANGLE x:6 y:6 index:0 size:5 angle:2
+None
+Get_ANGLE x:6 y:6 index:0 size:5 angle:2
+Not found
+ANGLE = 3
+x:6 y:6
+size : 5
+angle : 3
+---------
+Get_ANGLE x:6 y:6 index:0 size:5 angle:3
+None
+Get_ANGLE x:6 y:6 index:0 size:5 angle:3
+Not found
+ANGLE = 4
+x:6 y:6
+size : 5
+angle : 4
+---------
+Get_ANGLE x:6 y:6 index:0 size:5 angle:4
+None
+Get_ANGLE x:6 y:6 index:0 size:5 angle:4
+Not found
+6
+ANGLE = 0
+x:6 y:6
+size : 6
+angle : 0
+---------
+Get_ANGLE x:6 y:6 index:0 size:6 angle:0
+None
+Get_ANGLE x:6 y:6 index:0 size:6 angle:0
+Not found
+ANGLE = 1
+x:6 y:6
+size : 6
+angle : 1
+---------
+Get_ANGLE x:6 y:6 index:0 size:6 angle:1
+None
+Get_ANGLE x:6 y:6 index:0 size:6 angle:1
+Not found
+ANGLE = 2
+x:6 y:6
+size : 6
+angle : 2
+---------
+Get_ANGLE x:6 y:6 index:0 size:6 angle:2
+None
+Get_ANGLE x:6 y:6 index:0 size:6 angle:2
+Not found
+ANGLE = 3
+x:6 y:6
+size : 6
+angle : 3
+---------
+Get_ANGLE x:6 y:6 index:0 size:6 angle:3
+None
+Get_ANGLE x:6 y:6 index:0 size:6 angle:3
+Not found
+ANGLE = 4
+x:6 y:6
+size : 6
+angle : 4
+---------
+Get_ANGLE x:6 y:6 index:0 size:6 angle:4
+None
+Get_ANGLE x:6 y:6 index:0 size:6 angle:4
+Not found
+ANGLE = 5
+x:6 y:6
+size : 6
+angle : 5
+---------
+Get_ANGLE x:6 y:6 index:0 size:6 angle:5
+None
+Get_ANGLE x:6 y:6 index:0 size:6 angle:5
+Not found
+a
+7

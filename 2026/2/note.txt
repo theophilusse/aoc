@@ -1,0 +1,80 @@
+1r
+2o
+4y
+8g
+16b
+32v
+
+6
+
+1 3 6 1 5
+
+roygbvroygbvroygbvroygbvroygbvroygbvroygbvroygbv
+                             ^
+r o = 1
+o b = 3
+b b = 6
+b v = 1
+v b = 5
+
+=======
+
+r r = 6
+r o = 1
+o y = 1
+y g = 1
+g b = 1
+b v = 1
+
+== 11
+
+=======
+
+r v = 5
+v b = 5
+b g = 5
+g y = 5
+y o = 5
+o r = 5
+
+== 30
+
+=======
+
+r v = 5
+v v = 6
+v v = 6
+v v = 6
+v v = 6
+v v = 6
+
+== 35
+
+======
+
+1 3 6 1 5
+
+i 0
+dat r prog o
+a=o b=o
+1
+i 1
+dat o prog b
+a=y b=b
+a=g b=b
+a=b b=b
+3
+i 4
+dat b prog b
+i 4
+dat b prog v
+a=v b=v
+1
+i 5
+dat v prog b
+a=r b=b
+a=o b=b
+a=y b=b
+a=g b=b
+a=b b=b
+5
