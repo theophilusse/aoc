@@ -212,7 +212,7 @@ class Microwave():
 			if s != None:
 				v = self.pressSequence(s)
 				if v == value:
-					print(str(v)+"/9999:"+self.display(s))
+					print(str(v)+"/9999:"+str(i)+":"+self.display(s))
 					return v
 			i = i + 1
 		return 0
