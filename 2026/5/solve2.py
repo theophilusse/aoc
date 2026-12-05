@@ -186,20 +186,39 @@ class Microwave():
 				return -1 # Exception("Overflow")
 		return counter
 
-	def sequence(self, index, base, length):
+	def getSequence(self, index, base, length):
 		seq = []
 		for i in range(0, length):
 			seq.append(-1)
 		p = length - 1
 		while p >= 0:
-			val = int(index / pow(base, p))
+			p2 = pow(base, p)
+			val = int(index / p2)
 			seq[p-length] = (val % base) - 1
-			if self.pressSequence(seq) == -1: # Optimization raise if overflow
-				return None
-			v = pow(base, p) * val
+			v = p2 * val
 			index = index - v
 			p = p - 1
 		return seq	
+
+	def sequence(self, index, base, length):
+		counter = 0
+		#p = 0
+		#while p < length:
+		p = length - 1
+		while p >= 0:
+			p2 = pow(base, p)
+			val = int(index / p2)
+			#print(index)
+			#print("val:"+str((val % base) - 1))
+			#input()
+			counter = self.button[(val % base) - 1].press(counter)
+			if counter >= 10000:
+				return -1
+			v = p2 * val
+			index = index - v
+			#p = p + 1
+			p = p - 1
+		return counter
 
 	def findSequence(self, value):
 		seq = []
@@ -208,12 +227,10 @@ class Microwave():
 		ttl = pow(base, length)
 		i = 0
 		while i < ttl:
-			s = self.sequence(i, base, length)
-			if s != None:
-				v = self.pressSequence(s)
-				if v == value:
-					print(str(v)+"/9999:"+str(i)+":"+self.display(s))
-					return v
+			v = self.sequence(i, base, length)
+			if v == value:
+				print(str(v)+"/9999:"+str(i)+":"+self.display(self.getSequence(i, base, length))+" = "+str(v))
+				return v
 			i = i + 1
 		return 0
 
